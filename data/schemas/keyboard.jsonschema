@@ -28,10 +28,10 @@
                     "$ref": "qmk.definitions.v1#/mcu_pin_array"
                 }
             }
-        },
+        }
     },
     "type": "object",
-    "not": { "required": [ "vendorId", "productId" ] }, // reject via keys...
+    "not": { "required": [ "vendorId", "productId" ] },
     "properties": {
         "keyboard_name": {"$ref": "qmk.definitions.v1#/text_identifier"},
         "keyboard_folder": {"$ref": "qmk.definitions.v1#/keyboard"},
@@ -423,7 +423,7 @@
             "properties": {
                 "animations": {
                     "type": "object",
-                    "propertyNames": { "$ref": "qmk.definitions.v1#/snake_case" }
+                    "propertyNames": { "$ref": "qmk.definitions.v1#/snake_case" },
                     "additionalProperties": {
                         "type": "boolean"
                     }
@@ -487,7 +487,7 @@
             "properties": {
                 "animations": {
                     "type": "object",
-                    "propertyNames": { "$ref": "qmk.definitions.v1#/snake_case" }
+                    "propertyNames": { "$ref": "qmk.definitions.v1#/snake_case" },
                     "additionalProperties": {
                         "type": "boolean"
                     }
@@ -556,7 +556,7 @@
             "properties": {
                 "animations": {
                     "type": "object",
-                    "propertyNames": { "$ref": "qmk.definitions.v1#/snake_case" }
+                    "propertyNames": { "$ref": "qmk.definitions.v1#/snake_case" },
                     "additionalProperties": {
                         "type": "boolean"
                     }
@@ -762,7 +762,7 @@
                                 "st7565": {"type": "boolean"},
                                 "wpm": {"type": "boolean"}
                             }
-                        }
+                        },
                         "watchdog": {"type": "boolean"},
                         "watchdog_timeout": {"$ref": "qmk.definitions.v1#/unsigned_int"},
                         "sync_matrix_state": {
